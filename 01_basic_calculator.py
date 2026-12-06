@@ -5,7 +5,7 @@ import tkinter as tk
 # ---------------- Main Window ----------------
 
 root = tk.Tk()
-root.title("Kabir's Calculator")
+root.title("Kabir's Python Calculator")
 root.geometry("350x480")
 root.resizable(True, True)
 root.configure(bg="#252525")
